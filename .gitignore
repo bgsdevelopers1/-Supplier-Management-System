@@ -1,0 +1,13 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Root-only dependency directories (never ignore assets/vendor or admin/css/js)
+/vendor/
+/node_modules/
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+*.log
